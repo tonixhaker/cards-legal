@@ -132,7 +132,7 @@
       <a href="privacy.html" id="link-privacy" data-i18n="privacy">Privacy policy</a> ·
       <a href="terms.html" id="link-terms" data-i18n="terms">Terms of use</a> ·
       <a href="mailto:tonixhaker@gmail.com" data-i18n="contact">Contact</a>
-      <div class="copy">© <span id="year"></span> Kodnyk · Anton Danilov</div>
+      <div class="copy">© <span id="year"></span> Kodnyk · <a id="link-author" href="https://tonixhaker.github.io/about">Anton Danilov</a></div>
     </footer>
   </div>
 
@@ -216,6 +216,8 @@
     // Carry the language into the legal pages.
     document.getElementById('link-privacy').href = 'privacy.html?lang=' + active;
     document.getElementById('link-terms').href = 'terms.html?lang=' + active;
+    document.getElementById('link-author').href =
+      'https://tonixhaker.github.io/about/?lang=' + active;
     document.getElementById('year').textContent = new Date().getFullYear();
 
     // Feature showcase: hovering a feature highlights it and swaps the
